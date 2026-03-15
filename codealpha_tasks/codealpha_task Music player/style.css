@@ -1,0 +1,148 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0f0f1b;
+}
+
+/* Compact Player */
+.player{
+    width:320px;
+    background:#111;
+    padding:18px;
+    border-radius:18px;
+    text-align:center;
+    color:white;
+    box-shadow:0 0 35px rgba(0,255,255,0.2);
+}
+
+/* Neon Disc */
+.disc{
+    width:140px;
+    height:140px;
+    margin:0 auto 15px;
+    border-radius:50%;
+    background:conic-gradient(#00f5ff, #ff00c8, #00f5ff);
+    animation:spin 4s linear infinite;
+    animation-play-state: paused;
+    box-shadow:0 0 35px #00f5ff;
+}
+
+@keyframes spin{
+    100%{ transform:rotate(360deg); }
+}
+
+.song-info h2{
+    font-size:16px;
+}
+
+.song-info p{
+    font-size:13px;
+    color:#aaa;
+    margin-bottom:12px;
+}
+
+/* Progress */
+.progress-container{
+    background:#222;
+    height:6px;
+    border-radius:10px;
+    margin:12px 0;
+    cursor:pointer;
+}
+
+.progress{
+    height:100%;
+    width:0%;
+    background:#00f5ff;
+    border-radius:10px;
+}
+
+/* Neon Buttons */
+.controls button{
+    background:none;
+    border:2px solid #00f5ff;
+    color:#00f5ff;
+    padding:6px 12px;
+    margin:8px;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.controls button:hover{
+    background:#00f5ff;
+    color:black;
+    box-shadow:0 0 15px #00f5ff;
+}
+
+/* Visualizer */
+.visualizer{
+    display:flex;
+    justify-content:center;
+    margin:10px 0;
+    height:25px;
+}
+
+.visualizer span{
+    width:4px;
+    height:10px;
+    margin:0 3px;
+    background:#00f5ff;
+}
+
+/* Only active when playing */
+.visualizer.active span{
+    animation:wave 1s infinite ease-in-out;
+}
+
+@keyframes wave{
+    0%,100%{ height:10px; }
+    50%{ height:25px; }
+}
+
+/* Volume */
+.volume-box{
+    margin:8px 0;
+}
+
+.volume-box input{
+    width:80%;
+}
+
+/* Playlist */
+.playlist{
+    list-style:none;
+    max-height:90px;
+    overflow-y:auto;
+    margin-top:10px;
+    text-align:left;
+}
+
+.playlist li{
+    padding:6px;
+    cursor:pointer;
+    border-bottom:1px solid #222;
+    font-size:13px;
+}
+
+.playlist li:hover{
+    background:#222;
+    color:#00f5ff;
+}
+
+/* Mobile */
+@media(max-width:400px){
+    .player{
+        width:95%;
+    }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Neon Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="player">
+
+    <!-- Animated Disc -->
+    <div class="disc" id="disc"></div>
+
+    <!-- Song Info -->
+    <div class="song-info">
+        <h2 id="title">Song Name</h2>
+        <p id="artist">Artist</p>
+    </div>
+
+    <!-- Audio -->
+    <audio id="audio"></audio>
+
+    <!-- Progress Bar -->
+    <div class="progress-container" id="progress-container">
+        <div class="progress" id="progress"></div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button id="prev">⏮</button>
+        <button id="play">▶</button>
+        <button id="next">⏭</button>
+    </div>
+
+    <!-- Visualizer -->
+    <div class="visualizer" id="visualizer">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Volume -->
+    <div class="volume-box">
+        🔊 <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+    </div>
+
+    <!-- Playlist -->
+    <ul class="playlist" id="playlist"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
